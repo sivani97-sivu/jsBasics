@@ -1,0 +1,20 @@
+h1{
+    text-align: center;
+    background-color: rgb(48, 117, 163);
+}
+p{
+    font-style: italic;
+}
+body{
+    background-color: antiquewhite;
+}
+a{
+    transition: all 0.3s ease;
+}
+a:hover{
+    
+    background-color:rgb(207, 147, 69) ;
+    text-decoration: none;
+    border-radius: 5px;
+    padding: 10px;
+}
